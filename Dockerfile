@@ -1,1 +1,7 @@
-RlJPTSBweXRob246My4xMy1hbHBpbmUKCldPUktESVIgL2FwcApDT1BZIHByb3h5LnB5IC4KCkVYUE9TRSA4Nzg3CkNNRCBbInB5dGhvbjMiLCAicHJveHkucHkiXQo=
+FROM python:3.13-alpine
+
+WORKDIR /app
+COPY proxy.py .
+
+EXPOSE 8787
+CMD ["python3", "proxy.py"]
