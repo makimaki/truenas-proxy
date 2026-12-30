@@ -1,1 +1,46 @@
-IyB0cnVlbmFzLXByb3h5CgpOYXJyb3cgSFRUUCBwcm94eSBmb3IgdGhlIFRydWVOQVMgSlNPTi1SUEMgQVBJLiBIb2xkcyB0aGUgVHJ1ZU5BUyBBUEkga2V5CmxvY2FsbHkgKGVudikgYW5kIGV4cG9zZXMgYSBzbWFsbCBIVFRQIEFQSSB3aXRoIEJlYXJlciB0b2tlbiBhdXRoOgoKLSBgR0VUIC9oZWFsdGhgCi0gYFBPU1QgL3JwYyB7Im1ldGhvZCI6ICIuLi4iLCAicGFyYW1zIjogWy4uLl19YCDigJQgYWxsb3dsaXN0ZWQgbWV0aG9kcyBvbmx5OwogIGBhcHAudXBkYXRlYCBpcyByZXN0cmljdGVkIHRvIGBzZXJ2aWNlcy4qLmltYWdlYCBjaGFuZ2VzIGluc2lkZQogIGBjdXN0b21fY29tcG9zZV9jb25maWdgLCB2ZXJpZmllZCBhZ2FpbnN0IHRoZSBjdXJyZW50IGNvbmZpZwotIGBQT1NUIC9sb2dzIHsiYXBwX25hbWUiLCAiY29udGFpbmVyX2lkIiwgInRhaWxfbGluZXMifWAg4oCUIGJvdW5kZWQgdGFpbCB2aWEKICB0aGUgYGFwcC5jb250YWluZXJfbG9nX2ZvbGxvd2AgZXZlbnQgc291cmNlCgpXaHk6IFRydWVOQVMgcmVtb3ZlZCB0aGUgUkVTVCBBUEkgaW4gdGhlIDI2IGxpbmUsIGFuZCBKU09OLVJQQyBhdXRoIHJlcXVpcmVzCnRoZSBBUEkga2V5IGluc2lkZSB0aGUgV2ViU29ja2V0IHBheWxvYWQsIHdoaWNoIHNvbWUgY2xpZW50cyBjYW5ub3QgcHJvdmlkZS4KVGhpcyBwcm94eSBrZWVwcyB0aGUga2V5IG9uIHRoZSBOQVMgYW5kIGxldHMgY2xpZW50cyBjYWxsIGEgbmFycm93IEhUVFAgQVBJCndpdGggYSBzZXBhcmF0ZSBiZWFyZXIgdG9rZW4uCgojIyBFbnZpcm9ubWVudAoKfCBWYXJpYWJsZSB8IFJlcXVpcmVkIHwgRGVzY3JpcHRpb24gfAp8LS0tfC0tLXwtLS18CnwgYFRSVUVOQVNfSE9TVGAgfCBubyB8IFRydWVOQVMgaG9zdCAoZGVmYXVsdCBgbmFzLm1ha2ltYWtpLmpwYCkgfAp8IGBUUlVFTkFTX1VTRVJOQU1FYCB8IHllcyB8IFRydWVOQVMgdXNlcm5hbWUgZm9yIEFQSSBrZXkgYXV0aCB8CnwgYFRSVUVOQVNfQVBJX0tFWWAgfCB5ZXMgfCBUcnVlTkFTIEFQSSBrZXkgfAp8IGBQUk9YWV9UT0tFTmAgfCB5ZXMgfCBCZWFyZXIgdG9rZW4gY2xpZW50cyBtdXN0IHByZXNlbnQgfAp8IGBUUlVFTkFTX1RMU19WRVJJRllgIHwgbm8gfCBTZXQgYDBgIHRvIHNraXAgVExTIHZlcmlmaWNhdGlvbiB8CnwgYFBPUlRgIHwgbm8gfCBMaXN0ZW4gcG9ydCAoZGVmYXVsdCBgODc4N2ApIHwKCiMjIFJ1bgoKYGBgc2gKZG9ja2VyIHJ1biAtZCAtLW5hbWUgdHJ1ZW5hcy1wcm94eSAtcCAzMDMxMDo4Nzg3IFwKICAtZSBUUlVFTkFTX0hPU1Q9bmFzLmV4YW1wbGUuY29tIFwKICAtZSBUUlVFTkFTX1VTRVJOQU1FPWFkbWluIFwKICAtZSBUUlVFTkFTX0FQSV9LRVk9Li4uIFwKICAtZSBQUk9YWV9UT0tFTj0uLi4gXAogIGdoY3IuaW8vbWFraW1ha2kvdHJ1ZW5hcy1wcm94eTp2MC4xLjAKYGBgCgojIyBTZWN1cml0eSBub3RlcwoKLSBUaGUgQVBJIGtleSBuZXZlciBsZWF2ZXMgdGhlIE5BUzsgY2xpZW50cyBvbmx5IGhvbGQgYFBST1hZX1RPS0VOYC4KLSBPbmx5IGFsbG93bGlzdGVkIEpTT04tUlBDIG1ldGhvZHMgcGFzcy4gTm8gc3lzdGVtIHVwZGF0ZSwgcmVib290LCBvcgogIGRlbGV0ZS4KLSBQdXQgaXQgYmVoaW5kIGEgcmV2ZXJzZSBwcm94eSB3aXRoIG5ldHdvcmsgcmVzdHJpY3Rpb25zOyBkbyBub3QgZXhwb3NlCiAgaXQgdG8gdGhlIGludGVybmV0Lgo=
+# truenas-proxy
+
+Narrow HTTP proxy for the TrueNAS JSON-RPC API. Holds the TrueNAS API key
+locally (env) and exposes a small HTTP API with Bearer token auth:
+
+- `GET /health`
+- `POST /rpc {"method": "...", "params": [...]}` — allowlisted methods only;
+  `app.update` is restricted to `services.*.image` changes inside
+  `custom_compose_config`, verified against the current config
+- `POST /logs {"app_name", "container_id", "tail_lines"}` — bounded tail via
+  the `app.container_log_follow` event source
+
+Why: TrueNAS removed the REST API in the 26 line, and JSON-RPC auth requires
+the API key inside the WebSocket payload, which some clients cannot provide.
+This proxy keeps the key on the NAS and lets clients call a narrow HTTP API
+with a separate bearer token.
+
+## Environment
+
+| Variable | Required | Description |
+|---|---|---|
+| `TRUENAS_HOST` | no | TrueNAS host (default `nas.makimaki.jp`) |
+| `TRUENAS_USERNAME` | yes | TrueNAS username for API key auth |
+| `TRUENAS_API_KEY` | yes | TrueNAS API key |
+| `PROXY_TOKEN` | yes | Bearer token clients must present |
+| `TRUENAS_TLS_VERIFY` | no | Set `0` to skip TLS verification |
+| `PORT` | no | Listen port (default `8787`) |
+
+## Run
+
+```sh
+docker run -d --name truenas-proxy -p 30310:8787 \
+  -e TRUENAS_HOST=nas.example.com \
+  -e TRUENAS_USERNAME=admin \
+  -e TRUENAS_API_KEY=... \
+  -e PROXY_TOKEN=... \
+  ghcr.io/makimaki/truenas-proxy:v0.1.0
+```
+
+## Security notes
+
+- The API key never leaves the NAS; clients only hold `PROXY_TOKEN`.
+- Only allowlisted JSON-RPC methods pass. No system update, reboot, or
+  delete.
+- Put it behind a reverse proxy with network restrictions; do not expose
+  it to the internet.
